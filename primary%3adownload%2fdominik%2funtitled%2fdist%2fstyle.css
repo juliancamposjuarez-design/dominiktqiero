@@ -1,0 +1,111 @@
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+}
+
+body {
+
+  background: #f0f0f0;
+
+  font-family: 'Courier New', monospace;
+
+  padding: 20px;
+
+}
+
+.collage {
+
+  max-width: 800px;
+
+  margin: 0 auto;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 30px;
+
+}
+
+.item {
+
+  position: relative;
+
+  transform: rotate(var(--rotation, 0deg));
+
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+
+}
+
+/* Fotos */
+
+.item.photo img {
+
+  width: 100%;
+
+  display: block;
+
+  border: 10px solid white;
+
+  border-radius: 10px;
+
+}
+
+/* Texto grande */
+
+.text-big {
+
+  font-size: 3rem;
+
+  font-weight: bold;
+
+  color: #ff006e;
+
+  text-align: center;
+
+  padding: 40px;
+
+  background: white;
+
+  transform: rotate(-2deg);
+
+}
+
+/* Frase */
+
+.text-quote {
+
+  font-size: 1.5rem;
+
+  color: #8338ec;
+
+  text-align: center;
+
+  padding: 30px;
+
+  background: #fff5f5;
+
+  border: 3px dashed #ff006e;
+
+  transform: rotate(1deg);
+
+}
+
+/* Rotaciones */
+
+.item:nth-child(odd) {
+
+  --rotation: -2deg;
+
+}
+
+.item:nth-child(even) {
+
+  --rotation: 2deg;
+
+}
